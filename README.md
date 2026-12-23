@@ -1,17 +1,17 @@
+<div align="center">
+
 # UnixShell
 
-![Language](https://img.shields.io/badge/language-C-blue)
-![Standard](https://img.shields.io/badge/standard-gnu23-informational)
-![Build](https://img.shields.io/badge/build-CMake-064F8C?logo=cmake)
-![Platform](https://img.shields.io/badge/platform-Linux-lightgrey?logo=linux)
-![License](https://img.shields.io/badge/license-GPL--3.0-green)
+A minimal Unix shell written in C, built on POSIX APIs.
 
-A minimal Unix shell written in C (`gnu23`), built on POSIX APIs.
+![C gnu23](https://img.shields.io/badge/C_gnu23-A8B9CC?style=flat-square&logo=c&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white) [![License GPL-3.0](https://img.shields.io/badge/License_GPL--3.0-blue?style=flat-square)](LICENSE)
+
+</div>
 
 ## Features
 - **Raw-mode input**: the terminal is put into non-canonical mode via `termios` (`ICANON`, `ECHO` and `ISIG` disabled), and input is read and echoed one byte at a time.
 - **Command execution**: commands run in a child process via `fork()` & `execvp()`, and the parent waits with `waitpid()`.
-- **Built-ins**: `cd` No argument changes to `$HOME`.
+- **Built-ins**: `cd`; with no argument it changes to `$HOME`.
 - **Tab completion**: completes file paths in the current directory by longest prefix match.
 - **Signal handling**: `Ctrl+C` clears the current line, while child processes keep the default `SIGINT` behavior. `Ctrl+D` exits the shell.
 
@@ -42,8 +42,8 @@ Modify according to your distribution.
 
 ## Building
 ```bash
-git clone https://github.com/AverageAtBest000/shell
-cd shell
+git clone https://github.com/AverageAtBest000/UnixShell
+cd UnixShell
 make
 ./shell
 ```
